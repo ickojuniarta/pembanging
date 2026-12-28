@@ -1,0 +1,6 @@
+{
+  "name": "Layar Juri",
+  "description": "Studio kritik dan penjurian festival film pendek vertikal (Video A–F) dengan rubrik 14 kriteria objektif skala 1–10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
